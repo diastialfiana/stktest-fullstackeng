@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stk-blue: #103b9b;
+  --color-stk-bg: #f9fafb;
+}
+
+body {
+  background-color: var(--color-stk-bg);
+  color: #111827;
+}
