@@ -2,6 +2,19 @@
 
 A robust, full-stack application that implements a hierarchical menu tree system with Create, Read, Update, and Delete (CRUD) operations. The system supports nested menu items with unlimited depth and features a modern, responsive UI.
 
+## 🎥 Video Demo
+
+*(Replace the line below with your video link or simply drag-and-drop your .mp4 video file into this README on GitHub!)*
+[
+
+https://github.com/user-attachments/assets/1a36f2e2-cfcd-4807-861b-28d3d4113e4d
+
+
+
+](#)
+
+---
+
 ## 🎯 Features
 
 *   **Hierarchical Structure**: Display and manage menus in a nested tree structure with unlimited depth.
